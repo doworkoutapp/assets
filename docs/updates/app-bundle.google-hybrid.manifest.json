@@ -1,13 +1,13 @@
 {
   "appId": "do-workout-app",
   "channel": "google-hybrid",
-  "version": "1.1.101",
-  "buildTimestamp": 1796655570118,
-  "zipFile": "app-bundle-v1.1.101.google-hybrid.zip",
-  "zipSha256": "d46d4ef95f8b4125badaf06a07efee8e92373ceb61ea75c054a3b061953a5f46",
+  "version": "1.1.102",
+  "buildTimestamp": 1796659940536,
+  "zipFile": "app-bundle-v1.1.102.google-hybrid.zip",
+  "zipSha256": "da103f550bc83f9316a32fa2234228b7a7c21942cf1d7288b7d15a78eef3c793",
   "files": {
     "index.androidOffline.html": {
-      "sha256": "c3005ea31568408761203d9688431a7e7c6f1ddd6b1c9fd4239b268100554cd5",
+      "sha256": "337482a1ad8d495b7d984db454e68f4930969d32c634625047f4c0bbe04e2729",
       "size": 2280
     },
     "108.5f65fecb67677bc3.js": {
