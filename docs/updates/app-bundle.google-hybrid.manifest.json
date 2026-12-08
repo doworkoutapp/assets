@@ -1,18 +1,18 @@
 {
   "appId": "do-workout-app",
   "channel": "google-hybrid",
-  "version": "1.1.104",
-  "buildTimestamp": 1796754220207,
-  "zipFile": "app-bundle-v1.1.104.google-hybrid.zip",
-  "zipSha256": "80353f6b0232f2ff7949c7b8d8e71e639a185464eb1d81a545dfe646733eb8e5",
+  "version": "1.1.105",
+  "buildTimestamp": 1796763627721,
+  "zipFile": "app-bundle-v1.1.105.google-hybrid.zip",
+  "zipSha256": "a8d16386c1c1d7b1b39c7d36aa082651634e0cbe66a2321ddf033f8480a4f7e9",
   "files": {
     "index.androidOffline.html": {
-      "sha256": "4a811b82810ebb96f6039ca6d6a4eae7e145d5289228cea4391aa4b22df252c1",
+      "sha256": "2e8b951645835d765bfea8b7165e1d75730767e6e22fa474f2a2d9815f0e8817",
       "size": 2280
     },
-    "108.5f65fecb67677bc3.js": {
-      "sha256": "953f87ee69bce51d5babc65ac314cfd003f650d427470e39e2e560578c92d657",
-      "size": 70089
+    "108.d006b7aee95bdf6e.js": {
+      "sha256": "c16a1253888938cb4b236cb5cff7cf539bc39343c627150f72cffcbcc4c0506c",
+      "size": 70169
     },
     "182.47cdd6db7fbe2205.js": {
       "sha256": "5c628dac43cad59852c1d77ed7e621ff08e2552b1350b4997cf561da4b64e6cc",
