@@ -1,18 +1,18 @@
 {
   "appId": "do-workout-app",
   "channel": "offline",
-  "version": "1.1.105",
-  "buildTimestamp": 1796763858813,
-  "zipFile": "app-bundle-v1.1.105.cn.zip",
-  "zipSha256": "9dd8469ba7a8b1d80d2b5fe6d334db58969412892130cfa57535d2ad64a1b5b7",
+  "version": "1.1.106",
+  "buildTimestamp": 1797351194224,
+  "zipFile": "app-bundle-v1.1.106.cn.zip",
+  "zipSha256": "d41952c8c8dd91949fe28b2165cec96f6435422bd9ba7900e34a5788695c78f5",
   "files": {
     "index.androidOffline.html": {
-      "sha256": "4957e238fd9dee9376b1e2eb612a2d9a03f3cb3afe8ce5af2d0b916295a7f7dc",
+      "sha256": "9e363fa2333bedcf50d85b469706da315227af9873091f129fcf81c64bd93b5b",
       "size": 2281
     },
-    "108.d006b7aee95bdf6e.js": {
-      "sha256": "c16a1253888938cb4b236cb5cff7cf539bc39343c627150f72cffcbcc4c0506c",
-      "size": 70169
+    "108.848b57f289df74c8.js": {
+      "sha256": "e2df3cfec7c6cf0cb68d7e1bc491885fdd17a15cd98f4382c3a498c199e45378",
+      "size": 72844
     },
     "182.47cdd6db7fbe2205.js": {
       "sha256": "5c628dac43cad59852c1d77ed7e621ff08e2552b1350b4997cf561da4b64e6cc",
@@ -22,25 +22,25 @@
       "sha256": "56db9aa1a00cf14f23e92a7243f8933df7ace0851802df8bff0b307d70619db1",
       "size": 90050
     },
-    "214.87c2df5f4709e6bb.js": {
-      "sha256": "4aa9c42a37526f281a8dd27877c15af46b9c33c0f8420c68d28e5e0fa52f9780",
-      "size": 22126
-    },
-    "235.b8a858eab7024533.js": {
-      "sha256": "3b389782c78124cd149018ded34698e0779cab9536a64ed2bd1018889511b5c7",
-      "size": 30708
+    "235.2cf942305167e906.js": {
+      "sha256": "d8b7dd91a69324acb4e2c833510ea7100d98327af68ecb5f7da9a9e416da729f",
+      "size": 30734
     },
     "248.8241ed2f0b37d217.js": {
       "sha256": "eb6dd2603e5b2e15b0b12f07d5923e28801376c8cec72babfba8baaa35a2ec23",
       "size": 5669
     },
-    "275.72e2317bc9df0fe2.js": {
-      "sha256": "e21ae0a098ce7af74e4db7f47816dbe331be85a0eb95183497817a66d46ee7f1",
-      "size": 49553
+    "275.7804c8c004823501.js": {
+      "sha256": "3f2d18986d812792af742c3cc3eea426e7772bf068ac3a2367cc9271e90b0b6d",
+      "size": 51293
     },
-    "304.a0441f78bee6c1d6.js": {
-      "sha256": "04571fbbe16b8ee6332b8c9958b677b74e9c826e5880b6c59f6d724fc1c427a1",
-      "size": 223012
+    "276.e3e49f507c2349bf.js": {
+      "sha256": "b8a8439f6e8164b2a4234161efd798697bf4ba89159e9e0ba8aeec916a236f77",
+      "size": 15942
+    },
+    "304.07ff52757f7b4c1d.js": {
+      "sha256": "7f6636da68c79dce763a80373523352e0ef4e99fc13dd0ac3f5b96435befc14c",
+      "size": 223149
     },
     "357.20d7b9554a2131b5.js": {
       "sha256": "b203d32a9e2084e94aa3a278172235f01e6d59503859a2684e85c069464c803f",
