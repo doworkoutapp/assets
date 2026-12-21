@@ -1,13 +1,13 @@
 {
   "appId": "do-workout-app",
   "channel": "huawei-hybrid",
-  "version": "1.1.107",
-  "buildTimestamp": 1797697304946,
-  "zipFile": "app-bundle-v1.1.107.huawei-hybrid.zip",
-  "zipSha256": "7544b60728be967a99e936fb0c18b09b87300f71491c830104d2430818b56aec",
+  "version": "1.1.108",
+  "buildTimestamp": 1797867590914,
+  "zipFile": "app-bundle-v1.1.108.huawei-hybrid.zip",
+  "zipSha256": "22ac6aa0a70e0433d04693d09aa3e22d6c6add0a8876e4cba47f5b89cab4fbdb",
   "files": {
     "index.androidOffline.html": {
-      "sha256": "a3acdf1cec461c0bef84275b53e71cd8c6f9668e34e4827c95057e1a3574dfc8",
+      "sha256": "8fdac8c6c264bf45232a600d54fb7bcd0745d743e7d78383e65952668345e95e",
       "size": 2280
     },
     "115.0ccbdf914161c469.js": {
