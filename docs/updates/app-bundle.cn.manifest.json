@@ -1,17 +1,17 @@
 {
   "appId": "do-workout-app",
   "channel": "offline",
-  "version": "1.1.110",
-  "buildTimestamp": 1798198053013,
-  "zipFile": "app-bundle-v1.1.110.cn.zip",
-  "zipSha256": "74130ffa0b7d283faf0a8f91a4ea897221bb11bae962230e8c41aec036704d75",
+  "version": "1.1.111",
+  "buildTimestamp": 1798272785040,
+  "zipFile": "app-bundle-v1.1.111.cn.zip",
+  "zipSha256": "5b00d925606a1f10ba16ca424e99693af85dfaf95fd8780b2ac265b208dc34a0",
   "files": {
     "index.androidOffline.html": {
-      "sha256": "62ba28ac3c15faa5ca783833820955592a3af6deb83c616ae59177ee3c63a2e2",
+      "sha256": "52262aff188e2cbbeb0ef880b6f21a32b01b924c9772e6e1feff960cdb52d367",
       "size": 2303
     },
-    "115.0ccbdf914161c469.js": {
-      "sha256": "34927d3f79eda67ddf4456db44d1a8d7866eca713da27abaacf6388346baf5be",
+    "115.2d7a3ce1643b13ad.js": {
+      "sha256": "cce88e18bf3d61f4eee9c4afdc35e70fb9487256ae98b464b251caea6fc0ba65",
       "size": 25270
     },
     "167.c5c7be2bf6b8f7e1.js": {
@@ -26,17 +26,17 @@
       "sha256": "3c1ca66794e4b424d5e56ff187a4d7b52bbed2666f316d1643dc29c94e8dd5d8",
       "size": 8790
     },
-    "183.1dd48e0a63dff4e3.js": {
-      "sha256": "bc274281f621623e88da7a54c7342fec4f3d00a360c0aee759dcb2cd9b8c0692",
+    "183.ac8dd627d78d86c6.js": {
+      "sha256": "aa12ba72c474bc733452d13d6ebb763a900631d862da2be89868fecc41b970a4",
       "size": 42733
     },
     "211.e692c742ecc1dea3.js": {
       "sha256": "5587814b5777d329cbc28a32a7192e8cdd2bcd1e90370b1ad94324ef0c6c27fc",
       "size": 32692
     },
-    "220.70215e21056aeef6.js": {
-      "sha256": "5deeb67bfe17437255c85ee4c5981c1e37df42d842654c1a61873325e8353f01",
-      "size": 766030
+    "220.020118cd16757bfa.js": {
+      "sha256": "139e4f0e1828f27033015d8ed46251119f98ddb00fb3447bc4966543c55b4495",
+      "size": 766174
     },
     "234.0147cffb0cb57afe.js": {
       "sha256": "66cefad4d00f5c7028b2dec62fe957c9c06ed1e58768f98639e7f3e596e5a521",
